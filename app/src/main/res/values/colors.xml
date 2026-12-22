@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey">#FFCCCCCC</color>
+
+    <!-- Material 3 fallback palette (teal seed). Dynamic Colors replaces the theme roles on Android 12+. -->
+    <color name="m3_primary">#FF006A60</color>
+    <color name="m3_on_primary">#FFFFFFFF</color>
+    <color name="m3_primary_container">#FF9EF2E4</color>
+    <color name="m3_on_primary_container">#FF00201C</color>
+    <color name="m3_secondary">#FF4A635F</color>
+    <color name="m3_on_secondary">#FFFFFFFF</color>
+    <color name="m3_secondary_container">#FFCCE8E2</color>
+    <color name="m3_on_secondary_container">#FF05201C</color>
+    <color name="m3_tertiary">#FF456179</color>
+    <color name="m3_on_tertiary">#FFFFFFFF</color>
+    <color name="m3_tertiary_container">#FFCCE5FF</color>
+    <color name="m3_on_tertiary_container">#FF001D33</color>
+    <color name="m3_error">#FFBA1A1A</color>
+    <color name="m3_on_error">#FFFFFFFF</color>
+    <color name="m3_error_container">#FFFFDAD6</color>
+    <color name="m3_on_error_container">#FF410002</color>
+    <color name="m3_background">#FFF5FBF8</color>
+    <color name="m3_on_background">#FF171D1B</color>
+    <color name="m3_surface">#FFF5FBF8</color>
+    <color name="m3_on_surface">#FF171D1B</color>
+    <color name="m3_surface_variant">#FFDAE5E1</color>
+    <color name="m3_on_surface_variant">#FF3F4946</color>
+    <color name="m3_outline">#FF6F7976</color>
+    <color name="m3_surface_inverse">#FF2C3231</color>
+    <color name="m3_on_surface_inverse">#FFECF2EF</color>
+    <color name="m3_primary_inverse">#FF82D5C8</color>
+    <color name="m3_scrim">#FF000000</color>
+
+    <!-- Aliases for overlays that are inflated outside a themed activity. -->
+    <color name="color_primary">@color/m3_primary</color>
+    <color name="color_surface">@color/m3_surface</color>
+    <color name="color_text">@color/m3_on_surface</color>
+</resources>

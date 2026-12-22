@@ -1,0 +1,18 @@
+package io.github.ghazalyabiodun.floatpane.ui.view
+
+import android.content.Context
+import android.util.AttributeSet
+import android.view.KeyEvent
+import androidx.constraintlayout.widget.ConstraintLayout
+
+//TODO
+class FreeformRootViewGroup @JvmOverloads constructor(
+    context: Context, attrs: AttributeSet? = null
+) : ConstraintLayout(context, attrs) {
+
+    override fun dispatchKeyEvent(event: KeyEvent): Boolean {
+        if (event.keyCode == KeyEvent.KEYCODE_BACK) {
+        }
+        return super.dispatchKeyEvent(event)
+    }
+}

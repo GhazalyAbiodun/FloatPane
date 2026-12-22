@@ -1,0 +1,100 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'kotlin-kapt'
+    id 'kotlin-android-extensions'
+}
+
+android {
+    namespace 'io.github.ghazalyabiodun.floatpane'
+    compileSdk 32
+    buildToolsVersion "32.0.0"
+
+    defaultConfig {
+        applicationId "io.github.ghazalyabiodun.floatpane"
+        minSdk 27
+        targetSdk 32
+        versionCode 100
+        versionName "1.0.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        ndk {
+            // 设置支持的SO库架构
+            abiFilters 'arm64-v8a','armeabi-v7a' //, 'x86', 'armeabi-v7a', 'x86_64', 'arm64-v8a'
+        }
+    }
+
+    signingConfigs {
+        release {
+            storeFile file(System.getenv("FLOAT_PANE_KEYSTORE") ?: "${rootDir}/keystore.jks")
+            storePassword System.getenv("FLOAT_PANE_KEYSTORE_PASSWORD") ?: 'androidhas1'
+            keyAlias = System.getenv("FLOAT_PANE_KEY_ALIAS") ?: 'demo'
+            keyPassword System.getenv("FLOAT_PANE_KEY_PASSWORD") ?: 'androidhas1'
+        }
+    }
+
+    buildTypes {
+        release {
+            zipAlignEnabled true
+            shrinkResources true
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+configurations.all {
+    exclude group: 'androidx.appcompat', module: 'appcompat'
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.8.0'
+    implementation 'androidx.appcompat:appcompat:1.5.0'
+    implementation 'com.google.android.material:material:1.7.0-alpha03'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.navigation:navigation-fragment-ktx:2.3.5'
+    implementation 'androidx.navigation:navigation-ui-ktx:2.3.5'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.3'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
+
+
+    implementation("dev.rikka.rikkax.appcompat:appcompat:1.5.0.1")
+    implementation("dev.rikka.rikkax.widget:borderview:1.1.0")
+    implementation("dev.rikka.rikkax.recyclerview:recyclerview-ktx:1.3.1")
+
+    def shizuku_version = '12.1.0'
+    implementation "dev.rikka.shizuku:api:$shizuku_version"
+    implementation "dev.rikka.shizuku:provider:$shizuku_version"
+
+    def room_version = "2.4.3"
+    implementation "androidx.room:room-runtime:$room_version"
+    kapt "androidx.room:room-compiler:$room_version"
+    implementation "androidx.room:room-ktx:$room_version"
+
+    def preference_version = "1.2.0"
+    implementation "androidx.preference:preference-ktx:$preference_version"
+    implementation 'dev.rikka.rikkax.preference:simplemenu-preference:1.0.3'
+
+    implementation 'io.github.biezhi:TinyPinyin:2.0.3.RELEASE'
+
+    implementation 'com.airbnb.android:lottie:5.2.0'
+
+
+    implementation 'org.lsposed.hiddenapibypass:hiddenapibypass:4.3'
+
+}
+

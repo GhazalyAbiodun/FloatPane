@@ -1,0 +1,22 @@
+package io.github.ghazalyabiodun.floatpane.ui.splash
+
+import android.app.Application
+import android.content.Context
+import androidx.lifecycle.AndroidViewModel
+import io.github.ghazalyabiodun.floatpane.app.FloatPaneApp
+
+class SplashViewModel(application: Application) : AndroidViewModel(application) {
+    private val sp = application.getSharedPreferences(FloatPaneApp.APP_SETTINGS_NAME, Context.MODE_PRIVATE)
+
+    fun getBooleanSp(key: String, default: Boolean): Boolean {
+        return sp.getBoolean(key, default)
+    }
+
+    fun getIntSp(key: String, default: Int): Int {
+        return sp.getInt(key, default)
+    }
+
+    fun putIntSp(key: String, value: Int) {
+        sp.edit().putInt(key, value).apply()
+    }
+}

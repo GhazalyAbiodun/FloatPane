@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 dark fallback palette (teal seed). -->
+    <color name="m3_primary">#FF82D5C8</color>
+    <color name="m3_on_primary">#FF003731</color>
+    <color name="m3_primary_container">#FF005048</color>
+    <color name="m3_on_primary_container">#FF9EF2E4</color>
+    <color name="m3_secondary">#FFB0CCC6</color>
+    <color name="m3_on_secondary">#FF1C3532</color>
+    <color name="m3_secondary_container">#FF334B48</color>
+    <color name="m3_on_secondary_container">#FFCCE8E2</color>
+    <color name="m3_tertiary">#FFACCAE5</color>
+    <color name="m3_on_tertiary">#FF14324A</color>
+    <color name="m3_tertiary_container">#FF2C4961</color>
+    <color name="m3_on_tertiary_container">#FFCCE5FF</color>
+    <color name="m3_error">#FFFFB4AB</color>
+    <color name="m3_on_error">#FF690005</color>
+    <color name="m3_error_container">#FF93000A</color>
+    <color name="m3_on_error_container">#FFFFDAD6</color>
+    <color name="m3_background">#FF0F1513</color>
+    <color name="m3_on_background">#FFDEE4E1</color>
+    <color name="m3_surface">#FF0F1513</color>
+    <color name="m3_on_surface">#FFDEE4E1</color>
+    <color name="m3_surface_variant">#FF3F4946</color>
+    <color name="m3_on_surface_variant">#FFBEC9C5</color>
+    <color name="m3_outline">#FF899390</color>
+    <color name="m3_surface_inverse">#FFDEE4E1</color>
+    <color name="m3_on_surface_inverse">#FF2C3231</color>
+    <color name="m3_primary_inverse">#FF006A60</color>
+</resources>

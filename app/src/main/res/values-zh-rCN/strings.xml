@@ -1,0 +1,208 @@
+<resources>
+    <string name="app_name">Float Pane</string>
+    <string name="warn">提示</string>
+    <string name="done">确定</string>
+    <string name="cancel">取消</string>
+
+    <string name="lorem_ipsum" >"a"</string>
+
+    <!--SplashActivity-->
+    <string name="unsupported_android">Float Pane仅支持Android 10及以上系统</string>
+    <string name="privacy_title">隐私政策</string>
+    <string name="privacy_message">Float Pane 完全在您的设备本地运行，不会收集、存储或上传任何个人信息。\n\n使用的权限：\n1) 无障碍权限（可选）：用于保持 Float Pane 和侧边栏在后台存活，不会用于监控系统或用户。\n2) 通知使用权（可选）：为通知添加“使用 Float Pane 打开”操作，不会分析、存储或上传通知内容。\n3) 叠加窗口权限：用于在其他应用上层显示悬浮小窗。\n4) Shizuku：用于执行打开和控制小窗所需的系统级操作，所有命令均在设备本地执行。\n\nFloat Pane 不包含统计、崩溃上报、诊断日志或任何网络访问。</string>
+    <string name="agree">同意</string>
+    <string name="reject">拒绝</string>
+
+    <!--FreeformView-->
+    <string name="service_not_running">Shizuku服务没有运行，你是否为Float Pane授权了Shizuku？</string>
+    <string name="overlay_no_permission">没有悬浮窗权限</string>
+    <string name="app_is_running">该应用已经处于小窗模式</string>
+    <string name="create_display_fail">创建屏幕失败，这表示Float Pane可能不能在该ROM上运行，请联系开发者</string>
+
+    <!--fragment_home.xml-->
+    <string name="settings">设置</string>
+    <string name="accessibility_no_start_home">点击申请无障碍权限</string>
+    <string name="guide_help">帮助</string>
+    <string name="guide">查看指南</string>
+
+    <!--HomeFragment-->
+    <string name="try_to_init_shizuku">正在尝试激活Shizuku服务…</string>
+    <string name="shizuku_start_short">Shizuku已激活</string>
+    <string name="home_accessibility_warn_message">当前保活模式为无障碍服务，所以需要开启无障碍服务才可以正常运行。如果在你的设备上无障碍服务有问题或者你不想使用无障碍模式，可以去设置中切换保活模式</string>
+    <string name="go_to_start_accessibility">开启无障碍</string>
+    <string name="go_to_change_service_type">去切换保活服务类型</string>
+
+    <!--accessibility_config.xml-->
+    <string name="accessibility_desc">Float Pane保活服务。该服务可以保证Float Pane的后台存活。Float Pane不会通过该服务收集任何信息。</string>
+
+    <!--ChooseAppFloatingView-->
+    <string name="request_overlay_permission_fail">无法跳转到设置界面，请手动前往设置开启Float Pane的“显示在其他应用界面的上层”权限</string>
+    <string name="request_overlay_permission">请选择Float Pane开启“显示在其他应用界面的上层”权限</string>
+
+    <!--ChooseAppsActivity-->
+    <string name="label_floating_apps">侧边栏快捷应用选择</string>
+    <string name="label_notification_apps">接管通知应用选择</string>
+
+    <!--ChooseAppFloatingAdapter-->
+    <string name="all_apps">所有应用</string>
+    <string name="edit_apps">编辑</string>
+
+    <!--content_permission-->
+    <string name="permission_info">Float Pane 需要以下权限才能正常运行。点击任意卡片即可授权或修改权限。</string>
+    <string name="status_title">状态</string>
+    <string name="shizuku_title">Shizuku</string>
+    <string name="shizuku_no_start">Shizuku</string>
+    <string name="shizuku_start">Shizuku服务已经运行</string>
+    <string name="shizuku_ready_summary">点击重新连接。</string>
+    <string name="shizuku_not_ready_summary">点击启动 Shizuku。</string>
+    <string name="accessibility_title">无障碍服务</string>
+    <string name="accessibility_home_summary">无障碍保活模式需要此权限，点击开启或切换保活方式。</string>
+    <string name="accessibility_ready_summary">已开启，点击打开无障碍设置。</string>
+    <string name="accessibility_not_ready_summary">未开启，点击打开无障碍设置。</string>
+    <string name="overlay_title">显示在其他应用上层</string>
+    <string name="overlay_ready_summary">已允许，点击修改。</string>
+    <string name="overlay_not_ready_summary">未允许，点击授权。</string>
+    <string name="notification_title">通知使用权</string>
+    <string name="notification_ready_summary">已允许，点击修改。</string>
+    <string name="notification_not_ready_summary">未允许，点击授权（可选）。</string>
+    <string name="guide_help_summary">了解如何打开、移动和控制悬浮小窗。</string>
+    <string name="status_card_description">%1$s。%2$s</string>
+    <string name="accessibility_no_start">（可选）点击申请无障碍权限</string>
+    <string name="accessibility_start">无障碍服务已经运行</string>
+    <string name="overlay_no_start">点击申请叠加窗口权限</string>
+    <string name="overlay_start">叠加窗口已经授权</string>
+    <string name="notification_no_start">（可选）点击通知使用权限</string>
+    <string name="notification_start">通知使用权限已经授权</string>
+
+    <!--PermissionActivity-->
+    <string name="label_permission">权限</string>
+    <string name="no_permission">还有必要权限没有授权</string>
+
+    <!--activity_permission-->
+    <string name="next_step">下一步</string>
+
+    <!--SettingActivity-->
+    <string name="label_setting">设置</string>
+
+    <!--settings-->
+    <string name="category_base">基本设置</string>
+    <string name="switch_hide_recent">从最近任务隐藏</string>
+    <string name="switch_hide_recent_summary">在Float Pane中从多任务隐藏。划掉Float Pane再重新进入即可生效</string>
+    <string name="service_type_title">保活服务类型</string>
+    <string name="service_type_summary">默认为无障碍。如果无障碍在你的设备上有问题，可以选择前台通知。切换到前台通知时，请确保无障碍处于关闭状态。如果无障碍在你的设备上运行正常，请不要选择前台通知</string>
+    <string name="preference_reset_overlay_setting">重置叠加层位置与大小</string>
+    <string name="preference_reset_overlay_setting_summary">重置包括记录的小窗位置和大小、侧边栏的位置。可用于以上两者跳出屏外或尺寸异常而无法控制的问题</string>
+    <string name="compatible_title">兼容模式启动小窗（实验性）</string>
+    <string name="compatible_summary">使用兼容模式启动小窗，该模式可以解决小窗内软件通知、全屏后等界面尺寸异常的问题。兼容模式小窗界面缩放比例下一版本支持。</string>
+
+    <string name="category_freeform">小窗设置</string>
+    <string name="setting_freeform_dpi_title">小窗内界面缩放-竖屏</string>
+    <string name="setting_freeform_landscape_dpi_title">小窗内界面缩放-横屏</string>
+    <string name="remember_position_title">记住小窗位置与大小</string>
+    <string name="remember_position_summary">记住上次关闭小窗时的位置与大小</string>
+    <string name="change_dpi_title">在屏幕旋转时修改小窗缩放比例（实验性）</string>
+    <string name="change_dpi_summary">若未开启该选项，上述分别设置的小窗内界面缩放比例仅会在小窗首次启动时生效。开启该选项后，屏幕旋转时则会尝试改变缩放比例以达到上述设置的效果，但是部分应用会重新刷新内容。更严重地，在某些设备上可能会产生界面异常</string>
+    <string name="use_shizuku_refuse_to_fullscreen_title">使用Shizuku阻止应用跳出小窗到全屏(实验性)</string>
+    <string name="use_shizuku_refuse_to_fullscreen_summary">暂时只支持Android 12+。尝试使用Shizuku阻止小窗内的应用从小窗跳出到全屏。该功能仍在测试中，不保证阻止成功，并且会导致屏幕闪烁、卡顿等问题</string>
+    <string name="manual_adjust_freeform_rotation_title">手动调整小窗方向（实验性）</string>
+    <string name="manual_adjust_freeform_rotation_summary">开启后，允许通过双击底栏中部按钮来手动旋转小窗方向。因为设备的多样性，该功能未必达到预期，请理性看待</string>
+    <string name="auto_scale_title">自由缩放小窗（测试）</string>
+    <string name="auto_scale_summary">可按照自由比例缩放小窗</string>
+
+    <string name="category_floating">侧边栏</string>
+    <string name="switch_floating">全局侧边栏</string>
+    <string name="switch_floating_summary">通过侧边栏打开小窗应用</string>
+    <string name="menu_floating_position">侧边栏位置</string>
+    <string name="preference_quick_floating_app">快捷应用</string>
+    <string name="preference_quick_floating_app_summary">选择在侧边栏中展示的可以快速启动小窗的应用</string>
+    <string name="floating_alpha_title">侧边栏透明度</string>
+
+    <string name="category_notify">通知</string>
+    <string name="switch_notify_freeform">接管选定应用通知</string>
+    <string name="switch_notify_freeform_summary">在选定应用发送通知时，Float Pane会拦截并且发送一个相同内容的通知，但可以通过Float Pane开启该应用</string>
+    <string name="preference_notification_apps_summary">选择需要接管的应用</string>
+    <string name="preference_notification_apps">接管通知应用</string>
+
+    <!--menu_choose_apps.xml-->
+    <string name="search">搜索</string>
+    <string name="choose_all">全选</string>
+    <string name="choose_all_cancel">取消全选</string>
+
+    <!--FloatingAppsSortActivity-->
+    <string name="label_sort_apps">快捷应用排序</string>
+
+    <!--NotificationService.kt-->
+    <string name="freeform_channel_id">小窗应用通知</string>
+    <string name="open_by_freeform">小窗打开</string>
+
+    <!--SettingFragment-->
+    <string name="require_accessibility">请授权无障碍权限</string>
+    <string name="require_notification">请授权通知使用权限</string>
+    <string name="reset_success">重置成功，部分设置重启Float Pane后生效</string>
+    <string name="require_start_accessibility">请开启无障碍服务后再试</string>
+    <string name="require_stop_accessibility">请关闭无障碍服务后再试</string>
+    <string name="freeform_dpi_dialog_title">输入缩放值</string>
+    <string name="to_default">恢复默认</string>
+
+    <!--QuickStartTileService-->
+    <string name="choose_freeform_app">选择小窗应用</string>
+
+    <!--fragment_guide_first-->
+    <string name="hello">你好</string>
+    <string name="welcome">欢迎使用Float Pane</string>
+    <string name="guide_a">通过下面的教程，你将会更快地上手Float Pane</string>
+    <string name="button_step_a">一、使用Float Pane前的准备</string>
+    <string name="guide_a_text">\t\t<b>特别提醒：Float Pane 无法在Vulkan模式下运行，如果你开启过类似选项（如万花筒ROM-设置-系统-实验室中“使用Vulkan进行HWUI渲染”），请关闭该选项后，强行停止 Float Pane 再运行，否则将闪退！请注意，切换Vulkan选项可能会导致设备无法启动，请勿在主要设备上尝试！</b>\n\t\tFloat Pane 需要 Shizuku 才能打开小窗，如果你不了解 Shizuku，请自行查阅相关资料，配置完成后再使用 Float Pane。\n\t\tFloat Pane 目前支持多种启动方式，包括：1.侧边栏，2.快捷磁贴，3.预留活动等。</string>
+    <string name="button_step_b">二、了解Float Pane的控制方式</string>
+
+    <!--activity_guide_study-->
+
+    <!--GuideStudyActivity-->
+    <string name="guide_move">小窗如何移动？如何挂起？ 拖动指示的按钮到屏幕四角试试 从挂起状态恢复只需点击小窗界面即可</string>
+    <string name="guide_back">很好！\n那么如何在小窗中返回上一个界面？点击指示的按钮即可</string>
+    <string name="guide_close">太棒了！\n想要关闭小窗？点击指示的按钮即可</string>
+    <string name="guide_to_full">真不错！\n那么如何全屏化小窗？长按指示按钮试试</string>
+    <string name="guide_to_back_stage">聪明！\n不想终止小窗程序，又不想让其在屏幕上显示？试试后台挂起长按右键即可实现\n</string>
+    <string name="guide_scale">厉害了！\n后台挂起的程序将会在小窗应用选择界面的最上方展示，点击即可恢复。\n最后一项，如果对小窗进行缩放，试试拖动小窗下角高亮部分</string>
+    <string name="guide_success">恭喜你，已经了解了Float Pane的基本操作\n现在，你可以通过点击关闭按钮关闭该演示小窗</string>
+
+    <!--SecondFragment-->
+    <string name="no_step_done">请完成所有引导</string>
+    <string name="step_b_warn">请确保你已经阅读并完全理解“一、使用Float Pane前的准备”中的内容后，再开启该教程</string>
+    <string name="to_read_step_a">去阅读</string>
+    <string name="start_step_b">开始教程</string>
+
+    <!--fragment_second-->
+    <string name="have_done">完成</string>
+
+    <!--DonationActivity-->
+
+    <!--activity_donation.xml-->
+
+    <!--ChooseAppFloatingAdapter-->
+    <string name="fenshen">分身</string>
+    <string name="running">(正在运行)</string>
+
+    <!--FloatingActivity-->
+    <string name="floating_label">打开侧边栏</string>
+    <string name="require_foreground">请确保前台服务在运行，可以尝试切换保活服务类型来解决</string>
+
+    <!--ForegroundService-->
+    <string name="foreground_notification_name">前台服务通知</string>
+    <string name="foreground_notification_title">Float Pane正在后台运行</string>
+    <string name="foreground_notification_text">点击可打开侧边栏</string>
+
+    <!--bottom_nav_menu-->
+    <string name="home">首页</string>
+
+    <!--view_edit-->
+    <string name="input_freeform_dpi">范围-500~500</string>
+
+    <!--RecentActivity-->
+    <string name="recent_label">正在运行的小窗</string>
+
+    <string name="test">1111</string>
+
+    <!--task_view_menu_option-->
+    <string name="recent_open_by_freeform">使用Float Pane打开</string>
+</resources>
